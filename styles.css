@@ -1,0 +1,302 @@
+body {
+    background-color: #131312;
+    color: #E1E6F2;
+}
+
+/*Main heading of the page*/
+.htmlHeader {
+    color: #f28730;
+    text-align: center;
+    margin: 2rem auto;
+}
+
+.htmlNavbar {
+   margin: 2em 0;
+   padding: 0.5rem;
+}
+
+.htmlNavlink {
+    color: white;
+    text-decoration: none;
+    padding: 0.075rem;
+    margin: 5px;
+}
+
+.htmlNavlink:hover {
+    color: #f28730;
+    transition: 0.3s;
+}
+
+/*Doctype section*/
+
+.htmlMain {
+    max-width: 1000px;
+    min-width: 300px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.doctypeSection {
+    margin: 2px;
+    padding: 1rem;
+}
+
+.doctypeHeader {
+    text-align: center;;
+}
+
+.doctypeP {
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+hr {
+    margin-bottom: 30px;
+}
+
+/*Semantic section*/
+.semanticSection {
+    margin: 2px;
+    padding: 1rem;
+}
+
+
+.semanticHeader{
+    text-align: center;
+}
+
+/*relationship section*/
+.relationshipSection {
+    margin: 2px;
+    padding: 1rem;
+}
+
+.relationshipHeader {
+    text-align: center;
+}
+
+/*Form section*/
+.formSection {
+    margin: 2px;
+    padding: 1rem;
+}
+
+.formHeader {
+    text-align: center;
+}
+
+.attributeSection {
+    margin: 2px;
+    padding: 1rem;
+}
+
+.attributeHeader {
+    text-align: center;
+}
+
+.ntkSection {
+    margin: 2px;
+    padding: 1rem;
+}
+
+.ntkHeader {
+    text-align: center;
+}
+
+
+/*CSS Page*/
+
+/*Header*/
+.cssHeader {
+    color: #306af1;
+    text-align: center;
+    margin: 2rem auto;
+}
+
+.cssNavbar {
+   margin: 2em 0;
+   padding: 0.5rem;
+}
+
+.cssNavlink {
+    color: white;
+    text-decoration: none;
+    padding: 0.075rem;
+    margin: 5px;
+}
+
+.cssNavlink:hover {
+    color: #306af1;
+    transition: 0.3s;
+}
+
+.cssMain {
+    max-width: 1000px;
+    min-width: 300px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*Containers section*/
+.containers {
+    margin: 2px;
+    padding: 1rem;
+}
+
+.cssH2 {
+    text-align: center;
+}
+
+.cssH3 {
+    margin-top: 20px;
+    text-align: left;
+}
+
+
+/*Contact section*/
+
+.contactHeader {
+    color: #eae9e8;
+    text-align: center;
+    margin: 2rem auto;
+}
+
+.contactNavbar {
+   margin: 2em 0;
+   padding: 0.5rem;
+}
+
+.contactNavlink {
+    color: white;
+    text-decoration: none;
+    padding: 0.075rem;
+    margin: 5px;
+}
+
+.contactNavlink:hover {
+    color: #f5ebda;
+    transition: 0.3s;
+}
+
+.contactMain {
+    max-width: 1000px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+form {
+  width: 60vw;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 2em;
+}
+
+fieldset {
+    border: none;
+}
+
+fieldset label input[type="text"] {
+    width: auto;
+    margin: 0 0.5rem;
+}
+
+legend {
+    text-align: center;
+}
+
+label, legend {
+    display: block;
+    margin: 10px 0;
+    padding: 2px 0;
+}
+
+input {
+    width: 100%;
+    margin: 0 auto;
+    min-height: 1em;
+    padding: 0.4rem;
+    background-color: #3D3D3D;
+    color: #E1E6F2;
+    border-color: #3D3D3D;
+    border-radius: 5px;
+}
+
+#email-help {
+    opacity: 0.3;
+    margin-left: 0.5em;
+}
+
+.selectLabel {
+    text-align: center;
+}
+
+select {
+    width: 124px;
+    margin: 2em auto 7em ;
+    display: block;
+    padding: 0.4rem;
+    background-color: #3D3D3D;
+    color: #E1E6F2;
+    border-color: #3D3D3D;
+    border-radius: 5px;
+}
+
+select, option {
+    background-color: #3D3D3D;
+    color: #E1E6F2;
+    text-align: center;
+}
+
+input[type="radio"] {
+    width: auto;
+    margin: 0 auto;
+    padding: 2px;
+    cursor: pointer;
+}
+
+.message {
+    margin-top: 20px;
+    
+} 
+
+input, textarea {
+    margin: 0 auto;
+    background-color: #3D3D3D;
+    color: #E1E6F2;
+    border-color: #3D3D3D;
+    border-radius: 5px;
+    padding: 0.4rem;
+}
+
+textarea {
+    width: 100%;
+}
+
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+    border-color: #FCF9EA;
+    outline: 2px solid #FCF9EA;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #E1E6F2;
+    opacity: 0.5;
+}
+
+input[type="submit"] {
+    cursor: pointer;
+    width: 94px;
+    margin: 20px 0 0 0;
+    background-color: #eae9e8;
+    color: #131312;
+    font-weight: 550;
+}
+
+input[type="submit"]:hover {
+    background-color: #f5ebda;
+    transition: 0.3s;
+}
+
+input[type="submit"]:focus-visible {
+    border: 2px solid #131312;
+    outline: 2px solid #FCF9EA;
+}

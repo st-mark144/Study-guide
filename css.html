@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>CSS Fundamentals</title>
+  </head>
+
+  <body>
+    <header class="cssHeader">
+      <h1>Basics of CSS</h1>
+      <nav class="cssNavbar">
+        <a class="cssNavlink" href="#Home">Home</a>
+        <a class="cssNavlink" href="index.html">HTML</a>
+        <a class="cssNavlink" href="css.html">CSS</a>
+        <a class="cssNavlink" href="#Javascript">Javascript</a>
+        <a class="cssNavlink" href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main class="cssMain">
+      <article>
+        <section class="containers">
+          <h2 class="cssH2">CSS3</h2>
+          <hr>
+          <p>
+            In this section we will learn all about the CSS fundmanetals that
+            will lay the foundation of all of your CSS knowledge.
+          </p>
+          <h3 class="cssH3">What is CSS?</h3>
+          <p>
+            <strong><abbr title="Cascading Stylesheets">CSS</abbr></strong> is a
+            style sheet language used to define the presentation and visual
+            styling of a document written in a markup language like HTML. The
+            wonders you can make using CSS are unlimited!
+          </p>
+        </section>
+
+        <section class="containers">
+          <h2 class="cssH2">CSS Selectors</h2>
+          <p>
+            CSS selectors determine what elements CSS rules apply to. The
+            different types of selectors are <strong>Element Selctors</strong>
+            <code>(p)</code> which is the basic & standard way of calling an
+            element in CSS.
+            <p>The next selector is <strong>Class Selectors</strong>
+            <code>(.box)</code> which is the most common way of calling and
+            styling html elements. Class selectors can be used to style specific
+            elements and used for group styling, which means they are also
+            reusable.
+            </p>
+            <Strong>Descendant Selectors</Strong> are elements that are nested in another elements that you call in css, an example of a descendant selector is <code>(.card img)</code>, notice how the class ".card" is called, but the container inside "img" is being called right next to it.  
+          </p>
+          <p>
+            The last selector we will hit is <strong>Grouping Selectors</strong> this is a very stright forward selector. In css you can group elements but inserting a comma between each word, <code>(h1, h2)</code>. Doing this will make it able for you to style elements all together making your code more concise and readable.
+          </p>
+        </section>
+
+        <section class="containers">
+            <h2 class="cssH2">The Box Model</h2>
+            <p>The box model means that every element is a rectangular box composed of layers that affect size and spacing.</p>
+
+            <h3 class="cssH3">Content</h3>
+            <p>there are two types of content in CSS. The first one being a property you can use to generate content to an element. The other one being the content that lives inside the box model.</p>
+
+            <h3 class="cssH3">Padding</h3>
+            <p>Padding is very stright forward, it is the space that lives inside the element. Padding can give space and breathing room for your content.</p>
+
+            <h3 class="cssH3">Borders</h3>
+            <p>Borders is the space that lives inbetween the margin and padding of the element you're styling. It gives a visual outline around your content that you can style using <code>border-radius</code> <code>border-style</code> <code>color</code> and more!</p>
+
+            <h3 class="cssH3">Margin</h3>
+            <p>Think of margin as the "outer space" of your element. If padding is the content inside your element (land), and border is the space around the paddding and margin (sky), then margin is the space that lives outside of the border and padding. Providing visual spacing and basic positioning around your elements.</p>
+        </section>
+
+        <section class="containers">
+          <h2 class="cssH2">Width & Height</h2>
+          <p>Sizing controls how elements adapt to their containers.</p>
+
+          <h3>Units of measurement</h3>
+          <p>
+            <ul>
+              <li>"%"" is realtive</li>
+              <li>"px is fixed"</li>
+              <li>Max-width determines the maximum sized width of your element</li>
+            </ul>
+          </p>
+        </section>
+        
+        <section class="containers">
+          <h2 class="cssH2">Positioning</h2>
+          <p>Positioning is the process of controlling where an element is placed on a webpage relative to its normal position in the document flow. Types of positioning include: 
+            <ul>
+              <li><strong>Static</strong> - Elements are positioned in the normal flow of the document.</li>
+              <li><strong>Relative</strong> - Elements are positioned relative to their normal position in the document flow.</li>
+              <li><strong>Absolute</strong> - Elements are positioned relative to their nearest positioned ancestor.</li>
+              <li><strong>Fixed</strong> - Elements are positioned relative to the viewport (browser window).</li>
+            </ul>
+          </p>  
+        </section>
+
+        <section class="containers">
+          <h2 class="cssH2">Typography Basics</h2>
+          <p>Typography is the art and technique of arranging type to make written language legible, readable, and visually appealing when displayed. Here are some basic typography properties in CSS:</p>
+          <ul>
+            <li><strong>Font-size</strong> - Determines the size of the text.</li>
+            <li><strong>Line-height</strong> - Controls the vertical spacing between lines of text.</li>
+            <li><strong>Font-family</strong> - Specifies the typeface to be used.</li>
+            <li><strong>Font-weight</strong> - Controls the thickness of the font.</li>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>

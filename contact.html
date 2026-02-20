@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Contact Us</title>
+  </head>
+  <body>
+    <header class="contactHeader">
+      <h1>Contact Us</h1>
+      <nav class="contactNavbar">
+        <a class="contactNavlink" href="#Home">Home</a>
+        <a class="contactNavlink" href="index.html">HTML</a>
+        <a class="contactNavlink" href="css.html">CSS</a>
+        <a class="contactNavlink" href="#Javascript">Javascript</a>
+        <a class="contactNavlink" href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main class="contactMain">
+      <!--Account info-->
+      <legend>Tell us about yourself</legend>
+      <form class="contactForm">
+        <label for="firstName">
+          First Name:
+          <input
+            type="text"
+            name="firstName"
+            id="firstName"
+            placeholder="John"
+            required
+          />
+        </label>
+
+        <label for="lastName">
+          Last Name:
+          <input
+            type="text"
+            name="lastName"
+            id="lastName"
+            placeholder="Doe"
+            required
+          />
+        </label>
+
+        <label for="email">
+          Email:
+          <input
+            aria-describedby="email-help"
+            type="email"
+            name="email"
+            id="email"
+            placeholder="johndoe@example.com"
+            required
+          />
+          <small id="email-help"
+            >We'll never share your email with anyone else.</small
+          >
+        </label>
+
+        <label class="selectLabel" for="selection">
+          What would you like to contact us about?
+          <select name="selection" id="selection" required>
+            <option value="placeholder" disabled selected hidden>
+              Select a Topic
+            </option>
+            <option value="general">General Questions</option>
+            <option value="bugs">Bug Report</option>
+            <option value="idea">Feature Idea</option>
+            <option value="other">Other</option>
+          </select>
+        </label>
+
+        <!--Radio section-->
+        <fieldset>
+          <legend>How did you find us?</legend>
+          <label for="stack-overflow">
+            Stack Overflow
+            <input
+              type="radio"
+              name="findus"
+              id="stack-overflow"
+              value="stack-overflow"
+              checked
+            />
+          </label>
+
+          <label for="wmd">
+            WMD
+            <input type="radio" name="findus" id="wmd" value="wmd" />
+          </label>
+
+          <label for="google">
+            Google
+            <input type="radio" name="findus" id="google" value="google" />
+          </label>
+
+          <label for="other">
+            Other:
+            <input type="radio" name="findus" id="other" value="other" />
+          </label>
+
+          <label for="other-text">
+            <input
+              type="text"
+              name="findus"
+              id="other-text"
+              placeholder="Please specify"
+            />
+          </label>
+        </fieldset>
+
+        <!--message section-->
+        <label for="message">
+          Share your thoughts with us:
+          <textarea
+            aria-describedby="message-requirement"
+            class="message"
+            name="message"
+            id="message"
+            rows="10"
+            maxlength="500"
+            placeholder="Enter your message here..."
+            required
+          ></textarea>
+          <small id="message-requirement">Max 500 characters</small>
+        </label>
+
+        <input type="submit" value="Submit" />
+      </form>
+    </main>
+  </body>
+</html>
