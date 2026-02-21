@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fundamentals of HTML</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!--Heading of webpage-->
+    <header class="htmlHeader">
+      <h1>Basics of HTML</h1>
+      <nav class="htmlNavbar">
+        <a class="htmlNavlink" href="#Home">Home</a>
+        <a class="htmlNavlink" href="#HTML">HTML</a>
+        <a class="htmlNavlink" href="css.html">CSS</a>
+        <a class="htmlNavlink" href="#Javascript">Javascript</a>
+        <a class="htmlNavlink" href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main class="htmlMain">
+      <section class="doctypeSection">
+        <article>
+          <!--Beginning of article-->
+          <h2 class="doctypeHeader">Doctypes</h2>
+          <hr>
+          <p class="doctypeP">
+            <strong>Doctypes</strong> in html are the key fundamentals you should always consider
+            when coding. There are several doctypes, but the core ones we'll go
+            over is <code>&lt!DOCTYPE&gt</code>, <code>&ltHTML&gt</code>,
+            <code>&lthead&gt</code> & the <code>&ltbody&gt</code> elements.
+          </p>
+
+          <h3>What is a doctype?</h3>
+          <p>
+            Doctypes tells the browser the webpage is written in HTML5.
+            <abbr title="HyperText Markup Language"><strong>HTML</strong></abbr>
+            is a standardized system for tagging text files to achieve font,
+            color, graphics, and hyperlink effects on webpages. <br />
+            <strong>Head</strong> acts as a container for metadata and other
+            recourses that are not directly displayed on the webpage. It
+            provides essential information to the browser and search engines on
+            how to process and render the page. <br>
+            <strong>Body</strong> is where all of your content lives. This is where structure and semantic html elements thrive. In the body there lives:
+            <ul>
+                <li>Images</li>
+                <li>Links</li>
+                <li>Videos</li>
+                <li>Text</li>
+                <li>Design</li>
+                <li>and more!</li>
+            </ul>
+          </p>
+      </section>
+
+    <section class="semanticSection">
+            <h2 class="semanticHeader">Semantic Elements</h2>
+            <p><strong>Semantic tags</strong> are things that give meaning and structure to your webpage. It helps the accessibility and <strong><abbr title="Search Engine Optimization">SEO</abbr></strong> ranking of your website. When done right, this seperates the beginners from the pros. Semantic elements helps screen readers scan your webpage better and also greatly helps people with disabilities navigate your website. Different semantic tags are, but not limited too:
+            <ul>
+              <li>Section</li>
+              <li>Fieldset</li>
+              <li>Main</li>
+              <li>Header</li>
+              <li>Article</li>
+              <li>And many more.</li> 
+            </ul>
+            <a class="viewMore" href="accessiblity.html" target="_blank">More about accessiblity here.</a>
+            </p>
+
+
+    </section>    
+    
+    <section class="relationshipSection"> 
+      <h2 class="relationshipHeader">Parent-Child Relationships</h2>
+      <p>In html a parent-child relationship is an element nested inside another element. The parent element is the root, while the child is the nested element, while the grandhildren are nested inside the elements nested inside the parent and so on (totally not confusing).</p>
+    </section>
+
+    <section class="formSection">
+      <h2 class="formHeader">Forms</h2>
+      <p>Forms matter big time and can play a pretty big part of your webpage depending on what you're building. This html element is the only one that can display forms on your webpage. wheahter it's a quiz, submissions, forms, user feedback, ect this element will be your best friend. Forms uses semantic tag such as <strong>legend</strong>(<em>which, acts like the caption of your form</em>), <strong>label</strong>(<em>which links to your input</em>), <strong>input</strong>(<em>used in conjuction with label</em>), and more.</p>
+    </section>
+
+    <section class="attributeSection">
+      <h2 class="attributeHeader">Attributes</h2>
+      <p>Attributes add extra information or behavior to elements, a lot of them are nesscessary for SEO and accessibility as well.</p>
+    </section>
+
+    <section class="ntkSection">
+      <h2 class="ntkHeader">Nice to knows</h2>
+      <ul>
+        <li>Meta Tags</li>
+        <li>Aria Concepts</li>
+        <li>Rare tags</li>
+      </ul>
+    </section>
+
+        </article>
+    </main>
+  </body>
+</html>
