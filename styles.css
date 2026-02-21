@@ -5,14 +5,20 @@ body {
 
 /*Main heading of the page*/
 .htmlHeader {
+    display: flex;
     color: #f28730;
     text-align: center;
+    margin: auto 0;
+}
+
+.htmlHeader > h1 {
     margin: 2rem auto;
+    justify-content: center;
 }
 
 .htmlNavbar {
-   margin: 2em 0;
-   padding: 0.5rem;
+    margin: auto;
+    padding: 0.5rem;
 }
 
 .htmlNavlink {
@@ -108,14 +114,19 @@ hr {
 
 /*Header*/
 .cssHeader {
+     display: flex;
     color: #306af1;
-    text-align: center;
+    margin: auto 0;
+}
+
+.cssHeader > h1 {
     margin: 2rem auto;
+    justify-content: center;
 }
 
 .cssNavbar {
-   margin: 2em 0;
-   padding: 0.5rem;
+    margin: auto;
+    padding: 0.5rem;
 }
 
 .cssNavlink {
